@@ -768,11 +768,45 @@ a {
   }
 
   .hero-copy {
-    padding: 36px 0 28px;
+    padding: 0 0 22px;
+  }
+
+  .hero-shade {
+    background:
+      linear-gradient(180deg, rgba(7, 17, 28, 0.08) 0%, rgba(7, 17, 28, 0.12) 48%, rgba(7, 17, 28, 0.78) 72%, rgba(7, 17, 28, 0.92) 100%);
+  }
+
+  .hero .kicker {
+    margin-bottom: 6px;
+    font-size: 0.72rem;
+  }
+
+  .hero h1 {
+    margin-bottom: 8px;
+    font-size: clamp(1.7rem, 7.2vw, 2.15rem);
   }
 
   .hero p {
-    font-size: 1rem;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+
+  .hero-meta {
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  .hero .chip {
+    min-height: 32px;
+    padding: 4px 10px;
+    font-size: 0.82rem;
+  }
+
+  .hero .btn,
+  .hero .btn-ghost {
+    min-height: 44px;
+    padding: 8px 16px;
   }
 
   .tree-photo {
